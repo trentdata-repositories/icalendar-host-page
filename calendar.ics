@@ -1,0 +1,195 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DATA Events
+X-WR-TIMEZONE:America/Toronto
+X-WR-CALDESC:This is the public DATA club calendar! Users can subscribe to 
+ see current events and ongoings of the DATA club.
+BEGIN:VEVENT
+DTSTART:20261126T180000Z
+DTEND:20261126T210000Z
+DTSTAMP:20261205T190024Z
+UID:2as3225k52m25oscshhbe4la1t@google.com
+CREATED:20261106T033918Z
+DESCRIPTION:Come join us in the DRA Library Atrium for a <b><u>FREE</u></b>
+  NFC card!<br><br>Everyone is welcome\, regardless of skill\, technical ba
+ ckground\, or student status!<br><ul><li>Learn: Come learn how to program 
+ your NFC card to link to your socials\, resume\, or any other URL!</li><li
+ >Chat: Discuss how NFC works\, its real world applications\, and other ner
+ dy topics!</li></ul><br>We will be using <i>NFC Tools</i> (free version) 
+ for this event\, which is available on both Android and iOS mobile devices
+ . Feel free to get it yourself or have one of us demonstrate it for you! Y
+ ou can find the Google Play\, APK\, and App Store links here:<br><ul><li><
+ b>Google Play (Android):</b> <a href="https://play.google.com/store/apps/
+ details?id=com.wakdev.wdnfc&pcampaignid=web_share" target="_blank">NFC Too
+ ls</a>.</li><li><b>Official Website (Android):</b> <a href="https://www.w
+ akdev.com/en/apps/nfc-tools-se-android.html">NFC Tools SE</a>.</li><li><b>
+ App Store (iOS):</b> <a href="https://apps.apple.com/ca/app/nfc-tools/id1
+ 252962749" target="_blank">NFC Tools App</a>.</li></ul><br><i>This event a
+ nd poster have been approved by the TDSA.</i>
+X-ALT-DESC;FMTTYPE=text/html:Come join us in the DRA Library Atrium for a <
+ b><u>FREE</u></b> NFC card!<br><br>Everyone is welcome\, regardless of ski
+ ll\, technical background\, or student status!<br><ul><li>Learn: Come lear
+ n how to program your NFC card to link to your socials\, resume\, or any o
+ ther URL!</li><li>Chat: Discuss how NFC works\, its real world application
+ s\, and other nerdy topics!</li></ul><br>We will be using <i>NFC Tools</i>
+  (free version) for this event\, which is available on both Android and i
+ OS mobile devices. Feel free to get it yourself or have one of us demonstr
+ ate it for you! You can find the Google Play\, APK\, and App Store links h
+ ere:<br><ul><li><b>Google Play (Android):</b> <a href="https://play.googl
+ e.com/store/apps/details?id=com.wakdev.wdnfc&pcampaignid=web_share" target
+ ="_blank">NFC Tools</a>.</li><li><b>Official Website (Android):</b> <a hr
+ ef="https://www.wakdev.com/en/apps/nfc-tools-se-android.html">NFC Tools SE
+ </a>.</li><li><b>App Store (iOS):</b> <a href="https://apps.apple.com/ca/
+ app/nfc-tools/id1252962749" target="_blank">NFC Tools App</a>.</li></ul><b
+ r><i>This event and poster have been approved by the TDSA.</i>
+LAST-MODIFIED:20261123T200417Z
+LOCATION:DRA Library Atrium\, Table 1
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Uses of technology: NFC █
+TRANSP:OPAQUE
+ATTACH;FILENAME=event-promo-poster.png;FMTTYPE=image/png:https://drive.goog
+ le.com/open?id=1ATgDtoR3vIt2qV3stSNCHGwTJVpR35xD
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261119T200000Z
+DTEND:20261119T213000Z
+DTSTAMP:20261205T190024Z
+UID:7u89gb3u4b45vlhik341ose4fi@google.com
+CREATED:20261105T161838Z
+DESCRIPTION:Come to the Responsible AI Community Engagement Project (RAICEP
+ ) event in DRA 116!<br><br>This session is titled <b>Responsible AI in Act
+ ion: <i>Explore\, Build\, Discuss &amp\; Experience</i></b> and will incl
+ ude a mix of discussion and hands-on activities around AI.<br><br>Particip
+ ants will explore:<ul><li>The biggest benefits and opportunities associate
+ d with AI</li><li>What people need in order to trust AI</li><li>Key trust 
+ issues and concerns\, and how these could be addressed</li><li>A hands-on 
+ VR experience</li><li>Continued AI agent building and testing</li></ul><br
+ >There will also be <strong><b><u>FREE</u></b></strong> food provided at t
+ he event for participants! <br><br>For participants looking for something
+  more technical\, there will also be an <b>optional advanced activity</b>
+  for those who want to go a little deeper and push their AI skills furthe
+ r.<br><br>This event is hosted by one of the DATA club's partners: Mark Mc
+  Kenzie!
+X-ALT-DESC;FMTTYPE=text/html:Come to the Responsible AI Community Engagemen
+ t Project (RAICEP) event in DRA 116!<br><br>This session is titled <b>Resp
+ onsible AI in Action: <i>Explore\, Build\, Discuss &amp\; Experience</i></
+ b> and will include a mix of discussion and hands-on activities around AI
+ .<br><br>Participants will explore:<ul><li>The biggest benefits and opport
+ unities associated with AI</li><li>What people need in order to trust AI</
+ li><li>Key trust issues and concerns\, and how these could be addressed</l
+ i><li>A hands-on VR experience</li><li>Continued AI agent building and tes
+ ting</li></ul><br>There will also be <strong><b><u>FREE</u></b></strong> f
+ ood provided at the event for participants! <br><br>For participants look
+ ing for something more technical\, there will also be an <b>optional advan
+ ced activity</b> for those who want to go a little deeper and push their 
+ AI skills further.<br><br>This event is hosted by one of the DATA club's p
+ artners: Mark Mc Kenzie!
+LAST-MODIFIED:20261123T005018Z
+LOCATION:DRA 116
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:RAICEP: Responsible AI in Action (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261203T200000Z
+DTEND:20261203T213000Z
+DTSTAMP:20261205T190024Z
+UID:4m6jhuue5fip6rblcim7mm3hv4@google.com
+CREATED:20261118T061453Z
+DESCRIPTION:<p>You are invited to the third and final workshop of the term\
+ , <b>Responsible AI: </b><i><b>From Users to Innovators</b></i>. You can a
+ lso join via Zoom:</p><p></p><ul><li><b>Link:</b> <a href="https://trentu
+ .zoom.us/j/99006763130?pwd=784Pzb8l2FekQFh7nbfpKFwvROLX1g.1" target="_blan
+ k"><u><u><u>https://trentu.zoom.us/j/99006763130?pwd=784Pzb8l2FekQFh7nbfpK
+ FwvROLX1g.1</u></u></u></a></li><li><b>Meeting ID:</b> 99006763130</li><l
+ i><b>Passcode:</b> 447428</li></ul><br><p></p><p><b><u>FREE</u></b> food\
+ , snacks\, and refreshments will be provided for those attending in person
+ .</p><p><br></p><p><b>Participation schedule:</b></p><ul><li><b>3:00 PM to
+  3:30 PM:</b> VR experience (in person only)</li><li><b>3:30 PM to 4:30 P
+ M:</b> Interactive AI activities (in person and online)</li></ul><br><p>N
+ o technical or programming experience is required. Whether you are new to 
+ AI or use it regularly\, we encourage you to join us.</p><p><br></p><p>Thi
+ s workshop builds on previous sessions and will focus on creativity\, inno
+ vation\, and using AI to address real-world challenges.</p><p><br></p><p>P
+ articipants will have the opportunity to:</p><ul><li>Experience immersive 
+ technology through virtual reality</li><li>Explore human-AI collaboration 
+ through creative content and campaign development</li><li>Use AI to design
+ \, prototype\, and refine innovative solutions to real-world problems</li>
+ </ul><br><p>The Responsible AI Community Engagement Project is being deliv
+ ered through the Impact Microgrant Program and supported by the Trent Virt
+ ual Reality Club\, the Trent Durham Association for Technology &amp\; Adva
+ ncement (DATA) Club\, Trent University Durham Student Life\, and campus co
+ llaborators.</p>
+X-ALT-DESC;FMTTYPE=text/html:<p>You are invited to the third and final work
+ shop of the term\, <b>Responsible AI: </b><i><b>From Users to Innovators</
+ b></i>. You can also join via Zoom:</p><p></p><ul><li><b>Link:</b> <a hre
+ f="https://trentu.zoom.us/j/99006763130?pwd=784Pzb8l2FekQFh7nbfpKFwvROLX1g
+ .1" target="_blank"><u><u><u>https://trentu.zoom.us/j/99006763130?pwd=784P
+ zb8l2FekQFh7nbfpKFwvROLX1g.1</u></u></u></a></li><li><b>Meeting ID:</b> 9
+ 9006763130</li><li><b>Passcode:</b> 447428</li></ul><br><p></p><p><b><u>F
+ REE</u></b> food\, snacks\, and refreshments will be provided for those at
+ tending in person.</p><p><br></p><p><b>Participation schedule:</b></p><ul>
+ <li><b>3:00 PM to 3:30 PM:</b> VR experience (in person only)</li><li><b>
+ 3:30 PM to 4:30 PM:</b> Interactive AI activities (in person and online)<
+ /li></ul><br><p>No technical or programming experience is required. Whethe
+ r you are new to AI or use it regularly\, we encourage you to join us.</p>
+ <p><br></p><p>This workshop builds on previous sessions and will focus on 
+ creativity\, innovation\, and using AI to address real-world challenges.</
+ p><p><br></p><p>Participants will have the opportunity to:</p><ul><li>Expe
+ rience immersive technology through virtual reality</li><li>Explore human-
+ AI collaboration through creative content and campaign development</li><li
+ >Use AI to design\, prototype\, and refine innovative solutions to real-wo
+ rld problems</li></ul><br><p>The Responsible AI Community Engagement Proje
+ ct is being delivered through the Impact Microgrant Program and supported 
+ by the Trent Virtual Reality Club\, the Trent Durham Association for Techn
+ ology &amp\; Advancement (DATA) Club\, Trent University Durham Student Lif
+ e\, and campus collaborators.</p>
+LAST-MODIFIED:20261203T002929Z
+LOCATION:DRA 116
+SEQUENCE:2
+STATUS:CONFIRMED
+SUMMARY:RAICEP: From Users to Innovators (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261015T190000Z
+DTEND:20261015T203000Z
+DTSTAMP:20261205T190024Z
+UID:5ad3vm37uoid6qc36t11mue8hv@google.com
+CREATED:20261118T051130Z
+DESCRIPTION:<b>Workshop materials:</b> <a href="https://www.dropbox.com/sc
+ l/fo/coa2eqbttuycwp69imymc/AMD263jYjgJWKwPjtTbMLKA?rlkey=9h57j383u3n4j13uq
+ rc9jr5ak&st=qub498wu&dl=0" target="_blank"><u>Workshop Resources</u></a><b
+ r>The folder includes the resources from the session and can be revisited 
+ at any time.
+X-ALT-DESC;FMTTYPE=text/html:<b>Workshop materials:</b> <a href="https://w
+ ww.dropbox.com/scl/fo/coa2eqbttuycwp69imymc/AMD263jYjgJWKwPjtTbMLKA?rlkey=
+ 9h57j383u3n4j13uqrc9jr5ak&st=qub498wu&dl=0" target="_blank"><u>Workshop Re
+ sources</u></a><br>The folder includes the resources from the session and 
+ can be revisited at any time.
+LAST-MODIFIED:20261123T005032Z
+LOCATION:DRA 121
+SEQUENCE:2
+STATUS:CONFIRMED
+SUMMARY:RAICEP: Responsible AI & Cybersecurity (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270115T230000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261205T190024Z
+UID:698ni31fjp3t4aemj7ge14abip@google.com
+CREATED:20261122T220443Z
+LAST-MODIFIED:20261203T003038Z
+LOCATION:DRA 125
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Movie night: Before the cloud █
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
