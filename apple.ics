@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DATA Events
+X-WR-TIMEZONE:America/Toronto
+X-WR-CALDESC:This is the public DATA club calendar! Users can subscribe to 
+ see current events and ongoings of the DATA club.
+BEGIN:VEVENT
+DTSTART:20261126T180000Z
+DTEND:20261126T210000Z
+DTSTAMP:20261212T130024Z
+UID:2as3225k52m25oscshhbe4la1t@google.com
+CREATED:20261106T033918Z
+DESCRIPTION:Come join us in the DRA Library Atrium for a FREE NFC card!\n\n
+ Everyone is welcome\, regardless of skill\, technical background\, or stud
+ ent status!\n• Learn: Come learn how to program your NFC card to link to
+  your socials\, resume\, or any other URL!\n• Chat: Discuss how NFC work
+ s\, its real world applications\, and other nerdy topics!\n\nWe will be us
+ ing NFC Tools (free version) for this event\, which is available on both 
+ Android and iOS mobile devices. Feel free to get it yourself or have one o
+ f us demonstrate it for you! You can find the Google Play\, APK\, and App 
+ Store links here:\n• Google Play (Android): NFC Tools (https://play.goo
+ gle.com/store/apps/details?id=com.wakdev.wdnfc&pcampaignid=web_share).\n
+ • Official Website (Android): NFC Tools SE (https://www.wakdev.com/en/a
+ pps/nfc-tools-se-android.html).\n• App Store (iOS): NFC Tools App (http
+ s://apps.apple.com/ca/app/nfc-tools/id1252962749).\n\nThis event and poste
+ r have been approved by the TDSA.
+LAST-MODIFIED:20261123T200417Z
+LOCATION:DRA Library Atrium\, Table 1
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Uses of technology: NFC █
+TRANSP:OPAQUE
+ATTACH;FILENAME=event-promo-poster.png;FMTTYPE=image/png:https://drive.goog
+ le.com/open?id=1ATgDtoR3vIt2qV3stSNCHGwTJVpR35xD
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261015T190000Z
+DTEND:20261015T203000Z
+DTSTAMP:20261212T130024Z
+UID:5ad3vm37uoid6qc36t11mue8hv@google.com
+CREATED:20261118T051130Z
+DESCRIPTION:Workshop materials: Workshop Resources (https://www.dropbox.co
+ m/scl/fo/coa2eqbttuycwp69imymc/AMD263jYjgJWKwPjtTbMLKA?rlkey=9h57j383u3n4j
+ 13uqrc9jr5ak&st=qub498wu&dl=0)\nThe folder includes the resources from the
+  session and can be revisited at any time.
+LAST-MODIFIED:20261123T005032Z
+LOCATION:DRA 121
+SEQUENCE:2
+STATUS:CONFIRMED
+SUMMARY:RAICEP: Responsible AI & Cybersecurity (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261203T200000Z
+DTEND:20261203T213000Z
+DTSTAMP:20261212T130024Z
+UID:4m6jhuue5fip6rblcim7mm3hv4@google.com
+CREATED:20261118T061453Z
+DESCRIPTION:You are invited to the third and final workshop of the term\, R
+ esponsible AI: From Users to Innovators. You can also join via Zoom:\n\n
+ • Link: https://trentu.zoom.us/j/99006763130?pwd=784Pzb8l2FekQFh7nbfpKF
+ wvROLX1g.1\n• Meeting ID: 99006763130\n• Passcode: 447428\n\nFREE fo
+ od\, snacks\, and refreshments will be provided for those attending in per
+ son.\n\nParticipation schedule:\n• 3:00 PM to 3:30 PM: VR experience (i
+ n person only)\n• 3:30 PM to 4:30 PM: Interactive AI activities (in per
+ son and online)\n\nNo technical or programming experience is required. Whe
+ ther you are new to AI or use it regularly\, we encourage you to join us.\
+ n\nThis workshop builds on previous sessions and will focus on creativity\
+ , innovation\, and using AI to address real-world challenges.\n\nParticipa
+ nts will have the opportunity to:\n• Experience immersive technology thr
+ ough virtual reality\n• Explore human-AI collaboration through creative 
+ content and campaign development\n• Use AI to design\, prototype\, and r
+ efine innovative solutions to real-world problems\n\nThe Responsible AI Co
+ mmunity Engagement Project is being delivered through the Impact Microgran
+ t Program and supported by the Trent Virtual Reality Club\, the Trent Durh
+ am Association for Technology & Advancement (DATA) Club\, Trent University
+  Durham Student Life\, and campus collaborators.
+LAST-MODIFIED:20261203T002929Z
+LOCATION:DRA 116
+SEQUENCE:2
+STATUS:CONFIRMED
+SUMMARY:RAICEP: From Users to Innovators (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20270115T230000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261212T130024Z
+UID:698ni31fjp3t4aemj7ge14abip@google.com
+CREATED:20261122T220443Z
+LAST-MODIFIED:20261203T003038Z
+LOCATION:DRA 125
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Movie night: Before the cloud █
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261119T200000Z
+DTEND:20261119T213000Z
+DTSTAMP:20261212T130024Z
+UID:7u89gb3u4b45vlhik341ose4fi@google.com
+CREATED:20261105T161838Z
+DESCRIPTION:Come to the Responsible AI Community Engagement Project (RAICEP
+ ) event in DRA 116!\n\nThis session is titled Responsible AI in Action: Ex
+ plore\, Build\, Discuss & Experience and will include a mix of discussion
+  and hands-on activities around AI.\n\nParticipants will explore:• The b
+ iggest benefits and opportunities associated with AI\n• What people need
+  in order to trust AI\n• Key trust issues and concerns\, and how these c
+ ould be addressed\n• A hands-on VR experience\n• Continued AI agent bu
+ ilding and testing\n\nThere will also be FREE food provided at the event f
+ or participants! \n\nFor participants looking for something more technica
+ l\, there will also be an optional advanced activity for those who want t
+ o go a little deeper and push their AI skills further.\n\nThis event is ho
+ sted by one of the DATA club's partners: Mark Mc Kenzie!
+LAST-MODIFIED:20261123T005018Z
+LOCATION:DRA 116
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:RAICEP: Responsible AI in Action (Partnered)
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
